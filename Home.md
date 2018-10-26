@@ -2,7 +2,7 @@ How to download:
 
 1. Download both client and server from their respective repositories on GitHub.
 2. The files that can run are Client.java and Server.java
-3. Note that colours does not work on Windows computers.
+3. Note that colours does not work in Windows terminals.
 
 Instructions on how to navigate the application:
 
