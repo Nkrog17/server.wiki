@@ -13,7 +13,7 @@ We will make connections between server and clients.
 We will set up a GitHub repository for both server and client.
 We must figure out how to use Git with Eclipse projects.
 
-## First sprint backlog iteration
+### First sprint backlog iteration
 We will make a server which can serve multiple clients, check.
 We will make connections between server and clients, check.
 We will set up a GitHub repository for both server and client,  check.
@@ -25,7 +25,7 @@ The users will enter a name before connecting and every player connected will be
 We will make a final design of the game.
 We will make the functions, which will transfer data between clients and server.
 
-## Second sprint backlog iteration:
+### Second sprint backlog iteration:
 We will create the game lobby, where players connect before starting the game, check.
 The users will enter a name before connecting and every player connected will be notified when they connect, check.
 We will make a final design of the game, no.
@@ -37,7 +37,7 @@ There will also be a hangman game, as to live up to the game expectation.
 The chatting system will show who is writing to you on the other side.
 The chatting system will also have commands: a quit function, a help function, and different colour texts.
 
-## Third Sprint backlog iteration:
+### Third Sprint backlog iteration:
 The game will instead be a chat forum, and will require live chatting between clients, check.
 There will also be a hangman game, as to live up to the game expectation, not yet.
 The chatting system will show who is writing to you on the other side, check.
