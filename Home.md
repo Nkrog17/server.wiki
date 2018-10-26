@@ -1,3 +1,9 @@
+How to download:
+
+1. Download both client and server from their respective repositories on GitHub.
+2. The files that can run are Client.java and Server.java
+3. Note that colours does not work on Windows computers.
+
 Instructions on how to navigate the application:
 
 1. Open up the server, then open up the client on a different pc or workspace in Eclipse
