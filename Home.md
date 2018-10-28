@@ -11,4 +11,4 @@ Instructions on how to navigate the application:
 3. Note the IP Adress and Port Number from the output in the console of the server and tell your friends to write the same IP Adress and Port Number in the client
 4. Run the client and follow the client instructions from the console
 5. From the client, type /help to get a list of commands. (/hangman will start the hangman game)
-9. Have fun :)
+9. You can chat with the other connected clients.
