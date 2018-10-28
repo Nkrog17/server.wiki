@@ -1,3 +1,5 @@
+The communication protocol for this application is TCP.
+
 How to download:
 
 1. Download both client and server from their respective repositories on GitHub.
